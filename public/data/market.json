@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-12T08:53:44+00:00",
+  "generated_at": "2026-12-13T01:22:46+00:00",
   "timezone": "Asia/Tokyo",
   "fx": {
     "usd_jpy": 161.56,
@@ -1169,10 +1169,6 @@
       "status": "ok",
       "history": [
         {
-          "date": "2025-11-07",
-          "value": 5155.0
-        },
-        {
           "date": "2025-11-10",
           "value": 5166.0
         },
@@ -2248,10 +2244,6 @@
       "as_of": "2026-12-11",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-11-07",
-          "value": 4529.0
-        },
         {
           "date": "2025-11-10",
           "value": 4551.0
@@ -3329,10 +3321,6 @@
       "status": "ok",
       "history": [
         {
-          "date": "2025-11-07",
-          "value": 3623.0
-        },
-        {
           "date": "2025-11-10",
           "value": 3527.0
         },
@@ -4408,10 +4396,6 @@
       "as_of": "2026-12-11",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-11-07",
-          "value": 499.06
-        },
         {
           "date": "2025-11-10",
           "value": 496.98001
@@ -5525,10 +5509,6 @@
       "status": "ok",
       "history": [
         {
-          "date": "2025-11-07",
-          "value": 286.5
-        },
-        {
           "date": "2025-11-10",
           "value": 295.26999
         },
@@ -6640,10 +6620,6 @@
       "as_of": "2026-12-11",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-11-07",
-          "value": 278.82999
-        },
         {
           "date": "2025-11-10",
           "value": 290.10001
@@ -7757,10 +7733,6 @@
       "status": "ok",
       "history": [
         {
-          "date": "2025-11-07",
-          "value": 297.17999
-        },
-        {
           "date": "2025-11-10",
           "value": 298.72
         },
@@ -8872,10 +8844,6 @@
       "as_of": "2026-12-11",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-11-07",
-          "value": 15.25
-        },
         {
           "date": "2025-11-10",
           "value": 17.08
@@ -9989,10 +9957,6 @@
       "status": "ok",
       "history": [
         {
-          "date": "2025-11-07",
-          "value": 6728.7998
-        },
-        {
           "date": "2025-11-10",
           "value": 6832.43018
         },
@@ -11097,17 +11061,13 @@
       "symbol": "0331418A",
       "group": "fund",
       "currency": "JPY_10000",
-      "source_url": "https://finance.yahoo.co.jp/quote/0331418A/history",
+      "source_url": "https://www.am.mufg.jp/fund/253425.html",
       "price": 35767.0,
       "change": -832.0,
       "change_pct": -2.273,
       "as_of": "2026-12-11",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-11-07",
-          "value": 31686.0
-        },
         {
           "date": "2025-11-10",
           "value": 31817.0
@@ -12177,17 +12137,13 @@
       "symbol": "03311187",
       "group": "fund",
       "currency": "JPY_10000",
-      "source_url": "https://finance.yahoo.co.jp/quote/03311187/history",
+      "source_url": "https://emaxis.am.mufg.jp/fund/253266.html",
       "price": 42015.0,
       "change": -1149.0,
       "change_pct": -2.662,
       "as_of": "2026-12-11",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-11-07",
-          "value": 37592.0
-        },
         {
           "date": "2025-11-10",
           "value": 37812.0
@@ -13265,10 +13221,6 @@
       "status": "ok",
       "history": [
         {
-          "date": "2025-11-07",
-          "value": 11725.0
-        },
-        {
           "date": "2025-11-10",
           "value": 11783.0
         },
@@ -14344,10 +14296,6 @@
       "as_of": "2026-12-11",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-11-07",
-          "value": 19717.76
-        },
         {
           "date": "2025-11-10",
           "value": 20384.66
