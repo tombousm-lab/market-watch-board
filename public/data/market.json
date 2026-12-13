@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T01:22:46+00:00",
+  "generated_at": "2026-12-13T14:49:59+00:00",
   "timezone": "Asia/Tokyo",
   "fx": {
     "usd_jpy": 161.56,
@@ -11061,7 +11061,7 @@
       "symbol": "0331418A",
       "group": "fund",
       "currency": "JPY_10000",
-      "source_url": "https://www.am.mufg.jp/fund/253425.html",
+      "source_url": "https://finance.yahoo.co.jp/quote/0331418A/history",
       "price": 35767.0,
       "change": -832.0,
       "change_pct": -2.273,
@@ -12137,7 +12137,7 @@
       "symbol": "03311187",
       "group": "fund",
       "currency": "JPY_10000",
-      "source_url": "https://emaxis.am.mufg.jp/fund/253266.html",
+      "source_url": "https://finance.yahoo.co.jp/quote/03311187/history",
       "price": 42015.0,
       "change": -1149.0,
       "change_pct": -2.662,
