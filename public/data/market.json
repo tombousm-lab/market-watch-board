@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T19:06:22+00:00",
+  "generated_at": "2026-12-18T22:56:20+00:00",
   "timezone": "Asia/Tokyo",
   "fx": {
-    "usd_jpy": 161.584,
+    "usd_jpy": 161.77901,
     "previous_usd_jpy": 162.144,
-    "change": -0.56,
-    "change_pct": -0.345,
+    "change": -0.36499,
+    "change_pct": -0.225,
     "as_of": "2026-12-18",
     "previous_as_of": "2026-12-17",
     "status": "ok",
@@ -1149,7 +1149,7 @@
       },
       {
         "date": "2026-12-18",
-        "value": 161.584
+        "value": 161.77901
       }
     ]
   },
@@ -4402,9 +4402,9 @@
       "group": "us",
       "currency": "USD",
       "source_url": "https://finance.yahoo.com/quote/BRK-B",
-      "price": 573.75,
-      "change": 7.13,
-      "change_pct": 1.258,
+      "price": 576.16998,
+      "change": 9.54998,
+      "change_pct": 1.685,
       "as_of": "2026-12-18",
       "status": "ok",
       "history": [
@@ -5506,7 +5506,7 @@
         },
         {
           "date": "2026-12-18",
-          "value": 573.75
+          "value": 576.16998
         }
       ]
     },
@@ -5518,9 +5518,9 @@
       "group": "us",
       "currency": "USD",
       "source_url": "https://finance.yahoo.com/quote/TSM",
-      "price": 357.07999,
-      "change": 0.00998,
-      "change_pct": 0.003,
+      "price": 355.06,
+      "change": -2.01001,
+      "change_pct": -0.563,
       "as_of": "2026-12-18",
       "status": "ok",
       "history": [
@@ -6622,7 +6622,7 @@
         },
         {
           "date": "2026-12-18",
-          "value": 357.07999
+          "value": 355.06
         }
       ]
     },
@@ -6634,9 +6634,9 @@
       "group": "us",
       "currency": "USD",
       "source_url": "https://finance.yahoo.com/quote/GOOGL",
-      "price": 282.45999,
-      "change": 2.53998,
-      "change_pct": 0.907,
+      "price": 282.48999,
+      "change": 2.56998,
+      "change_pct": 0.918,
       "as_of": "2026-12-18",
       "status": "ok",
       "history": [
@@ -7738,7 +7738,7 @@
         },
         {
           "date": "2026-12-18",
-          "value": 282.45999
+          "value": 282.48999
         }
       ]
     },
@@ -7750,9 +7750,9 @@
       "group": "us",
       "currency": "USD",
       "source_url": "https://finance.yahoo.com/quote/ADSK",
-      "price": 222.47,
-      "change": 3.94,
-      "change_pct": 1.803,
+      "price": 222.75999,
+      "change": 4.22999,
+      "change_pct": 1.936,
       "as_of": "2026-12-18",
       "status": "ok",
       "history": [
@@ -8854,7 +8854,7 @@
         },
         {
           "date": "2026-12-18",
-          "value": 222.47
+          "value": 222.75999
         }
       ]
     },
@@ -8866,9 +8866,9 @@
       "group": "us",
       "currency": "USD",
       "source_url": "https://finance.yahoo.com/quote/TXG",
-      "price": 72.225,
-      "change": 2.085,
-      "change_pct": 2.973,
+      "price": 71.33,
+      "change": 1.19,
+      "change_pct": 1.697,
       "as_of": "2026-12-18",
       "status": "ok",
       "history": [
@@ -9970,7 +9970,7 @@
         },
         {
           "date": "2026-12-18",
-          "value": 72.225
+          "value": 71.33
         }
       ]
     },
@@ -9982,9 +9982,9 @@
       "group": "index",
       "currency": "PTS",
       "source_url": "https://finance.yahoo.com/quote/%5EGSPC",
-      "price": 7296.83008,
-      "change": 100.22998,
-      "change_pct": 1.393,
+      "price": 7301.33008,
+      "change": 104.72998,
+      "change_pct": 1.455,
       "as_of": "2026-12-18",
       "status": "ok",
       "history": [
@@ -11086,7 +11086,7 @@
         },
         {
           "date": "2026-12-18",
-          "value": 7296.83008
+          "value": 7301.33008
         }
       ]
     },
@@ -14338,9 +14338,9 @@
       "group": "metal",
       "currency": "JPY_GRAM",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF/",
-      "price": 19079.33,
-      "change": -389.33,
-      "change_pct": -2.0,
+      "price": 19115.36,
+      "change": -353.3,
+      "change_pct": -1.815,
       "as_of": "2026-12-18",
       "status": "ok",
       "history": [
@@ -15478,7 +15478,7 @@
         },
         {
           "date": "2026-12-18",
-          "value": 19079.33
+          "value": 19115.36
         }
       ]
     }
