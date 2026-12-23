@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T15:54:16+00:00",
+  "generated_at": "2026-12-23T21:25:29+00:00",
   "timezone": "Asia/Tokyo",
   "fx": {
-    "usd_jpy": 161.88901,
+    "usd_jpy": 161.80901,
     "previous_usd_jpy": 161.692,
-    "change": 0.19701,
-    "change_pct": 0.122,
+    "change": 0.11701,
+    "change_pct": 0.072,
     "as_of": "2026-12-23",
     "previous_as_of": "2026-12-22",
     "status": "ok",
@@ -1149,7 +1149,7 @@
       },
       {
         "date": "2026-12-23",
-        "value": 161.88901
+        "value": 161.80901
       }
     ]
   },
@@ -4402,9 +4402,9 @@
       "group": "us",
       "currency": "USD",
       "source_url": "https://finance.yahoo.com/quote/BRK-B",
-      "price": 586.88,
-      "change": 2.71002,
-      "change_pct": 0.464,
+      "price": 585.41998,
+      "change": 1.25,
+      "change_pct": 0.214,
       "as_of": "2026-12-23",
       "status": "ok",
       "history": [
@@ -5506,7 +5506,7 @@
         },
         {
           "date": "2026-12-23",
-          "value": 586.88
+          "value": 585.41998
         }
       ]
     },
@@ -5518,9 +5518,9 @@
       "group": "us",
       "currency": "USD",
       "source_url": "https://finance.yahoo.com/quote/TSM",
-      "price": 343.065,
-      "change": -4.025,
-      "change_pct": -1.16,
+      "price": 349.85001,
+      "change": 2.76001,
+      "change_pct": 0.795,
       "as_of": "2026-12-23",
       "status": "ok",
       "history": [
@@ -6622,7 +6622,7 @@
         },
         {
           "date": "2026-12-23",
-          "value": 343.065
+          "value": 349.85001
         }
       ]
     },
@@ -6634,9 +6634,9 @@
       "group": "us",
       "currency": "USD",
       "source_url": "https://finance.yahoo.com/quote/GOOGL",
-      "price": 287.76999,
-      "change": -2.15002,
-      "change_pct": -0.742,
+      "price": 289.42001,
+      "change": -0.5,
+      "change_pct": -0.172,
       "as_of": "2026-12-23",
       "status": "ok",
       "history": [
@@ -7738,7 +7738,7 @@
         },
         {
           "date": "2026-12-23",
-          "value": 287.76999
+          "value": 289.42001
         }
       ]
     },
@@ -7750,9 +7750,9 @@
       "group": "us",
       "currency": "USD",
       "source_url": "https://finance.yahoo.com/quote/ADSK",
-      "price": 218.245,
-      "change": -1.875,
-      "change_pct": -0.852,
+      "price": 215.8,
+      "change": -4.32,
+      "change_pct": -1.963,
       "as_of": "2026-12-23",
       "status": "ok",
       "history": [
@@ -8854,7 +8854,7 @@
         },
         {
           "date": "2026-12-23",
-          "value": 218.245
+          "value": 215.8
         }
       ]
     },
@@ -8866,9 +8866,9 @@
       "group": "us",
       "currency": "USD",
       "source_url": "https://finance.yahoo.com/quote/TXG",
-      "price": 68.415,
-      "change": -0.655,
-      "change_pct": -0.948,
+      "price": 70.37,
+      "change": 1.3,
+      "change_pct": 1.882,
       "as_of": "2026-12-23",
       "status": "ok",
       "history": [
@@ -9970,7 +9970,7 @@
         },
         {
           "date": "2026-12-23",
-          "value": 68.415
+          "value": 70.37
         }
       ]
     },
@@ -9982,9 +9982,9 @@
       "group": "index",
       "currency": "PTS",
       "source_url": "https://finance.yahoo.com/quote/%5EGSPC",
-      "price": 7325.54004,
-      "change": 22.02002,
-      "change_pct": 0.301,
+      "price": 7378.43994,
+      "change": 74.91992,
+      "change_pct": 1.026,
       "as_of": "2026-12-23",
       "status": "ok",
       "history": [
@@ -11086,7 +11086,7 @@
         },
         {
           "date": "2026-12-23",
-          "value": 7325.54004
+          "value": 7378.43994
         }
       ]
     },
@@ -11097,7 +11097,7 @@
       "symbol": "0331418A",
       "group": "fund",
       "currency": "JPY_10000",
-      "source_url": "https://www.am.mufg.jp/fund/253425.html",
+      "source_url": "https://finance.yahoo.co.jp/quote/0331418A/history",
       "price": 36685.0,
       "change": -150.0,
       "change_pct": -0.407,
@@ -12177,7 +12177,7 @@
       "symbol": "03311187",
       "group": "fund",
       "currency": "JPY_10000",
-      "source_url": "https://emaxis.am.mufg.jp/fund/253266.html",
+      "source_url": "https://finance.yahoo.co.jp/quote/03311187/history",
       "price": 43675.0,
       "change": -180.0,
       "change_pct": -0.41,
@@ -14338,9 +14338,9 @@
       "group": "metal",
       "currency": "JPY_GRAM",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF/",
-      "price": 18728.1,
-      "change": -24.52,
-      "change_pct": -0.131,
+      "price": 18922.26,
+      "change": 169.64,
+      "change_pct": 0.905,
       "as_of": "2026-12-23",
       "status": "ok",
       "history": [
@@ -15482,7 +15482,7 @@
         },
         {
           "date": "2026-12-23",
-          "value": 18728.1
+          "value": 18922.26
         }
       ]
     }
