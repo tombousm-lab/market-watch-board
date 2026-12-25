@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T03:15:20+00:00",
+  "generated_at": "2026-12-25T10:54:05+00:00",
   "timezone": "Asia/Tokyo",
   "fx": {
-    "usd_jpy": 161.87199,
+    "usd_jpy": 161.8,
     "previous_usd_jpy": 161.80901,
-    "change": 0.06298,
-    "change_pct": 0.039,
+    "change": -0.00901,
+    "change_pct": -0.006,
     "as_of": "2026-12-25",
     "previous_as_of": "2026-12-24",
     "status": "ok",
@@ -1149,7 +1149,7 @@
       },
       {
         "date": "2026-12-25",
-        "value": 161.87199
+        "value": 161.8
       }
     ]
   },
@@ -1162,9 +1162,9 @@
       "group": "jp",
       "currency": "JPY",
       "source_url": "https://finance.yahoo.co.jp/quote/6301.T",
-      "price": 6157.0,
-      "change": -19.0,
-      "change_pct": -0.308,
+      "price": 6135.0,
+      "change": -41.0,
+      "change_pct": -0.664,
       "as_of": "2026-12-25",
       "status": "ok",
       "history": [
@@ -2234,7 +2234,7 @@
         },
         {
           "date": "2026-12-25",
-          "value": 6157.0
+          "value": 6135.0
         }
       ]
     },
@@ -2246,9 +2246,9 @@
       "group": "jp",
       "currency": "JPY",
       "source_url": "https://finance.yahoo.co.jp/quote/4063.T",
-      "price": 5480.0,
-      "change": -32.0,
-      "change_pct": -0.581,
+      "price": 5483.0,
+      "change": -29.0,
+      "change_pct": -0.526,
       "as_of": "2026-12-25",
       "status": "ok",
       "history": [
@@ -3318,7 +3318,7 @@
         },
         {
           "date": "2026-12-25",
-          "value": 5480.0
+          "value": 5483.0
         }
       ]
     },
@@ -3330,9 +3330,9 @@
       "group": "jp",
       "currency": "JPY",
       "source_url": "https://finance.yahoo.co.jp/quote/2802.T",
-      "price": 4207.0,
-      "change": -42.0,
-      "change_pct": -0.988,
+      "price": 4202.0,
+      "change": -47.0,
+      "change_pct": -1.106,
       "as_of": "2026-12-25",
       "status": "ok",
       "history": [
@@ -4402,7 +4402,7 @@
         },
         {
           "date": "2026-12-25",
-          "value": 4207.0
+          "value": 4202.0
         }
       ]
     },
