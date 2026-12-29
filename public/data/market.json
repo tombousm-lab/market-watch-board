@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T03:49:09+00:00",
+  "generated_at": "2026-12-29T12:53:34+00:00",
   "timezone": "Asia/Tokyo",
   "fx": {
-    "usd_jpy": 162.72501,
+    "usd_jpy": 162.73599,
     "previous_usd_jpy": 161.907,
-    "change": 0.81801,
-    "change_pct": 0.505,
+    "change": 0.82899,
+    "change_pct": 0.512,
     "as_of": "2026-12-29",
     "previous_as_of": "2026-12-28",
     "status": "ok",
@@ -1149,7 +1149,7 @@
       },
       {
         "date": "2026-12-29",
-        "value": 162.72501
+        "value": 162.73599
       }
     ]
   },
@@ -1162,9 +1162,9 @@
       "group": "jp",
       "currency": "JPY",
       "source_url": "https://finance.yahoo.co.jp/quote/6301.T",
-      "price": 6178.0,
-      "change": 10.0,
-      "change_pct": 0.162,
+      "price": 6199.0,
+      "change": 31.0,
+      "change_pct": 0.503,
       "as_of": "2026-12-29",
       "status": "ok",
       "history": [
@@ -2234,7 +2234,7 @@
         },
         {
           "date": "2026-12-29",
-          "value": 6178.0
+          "value": 6199.0
         }
       ]
     },
@@ -2246,9 +2246,9 @@
       "group": "jp",
       "currency": "JPY",
       "source_url": "https://finance.yahoo.co.jp/quote/4063.T",
-      "price": 5581.0,
-      "change": 73.0,
-      "change_pct": 1.325,
+      "price": 5592.0,
+      "change": 84.0,
+      "change_pct": 1.525,
       "as_of": "2026-12-29",
       "status": "ok",
       "history": [
@@ -3318,7 +3318,7 @@
         },
         {
           "date": "2026-12-29",
-          "value": 5581.0
+          "value": 5592.0
         }
       ]
     },
@@ -3330,9 +3330,9 @@
       "group": "jp",
       "currency": "JPY",
       "source_url": "https://finance.yahoo.co.jp/quote/2802.T",
-      "price": 4292.0,
-      "change": 57.0,
-      "change_pct": 1.346,
+      "price": 4294.0,
+      "change": 59.0,
+      "change_pct": 1.393,
       "as_of": "2026-12-29",
       "status": "ok",
       "history": [
@@ -4402,7 +4402,7 @@
         },
         {
           "date": "2026-12-29",
-          "value": 4292.0
+          "value": 4294.0
         }
       ]
     },
@@ -11085,7 +11085,7 @@
       "symbol": "0331418A",
       "group": "fund",
       "currency": "JPY_10000",
-      "source_url": "https://www.am.mufg.jp/fund/253425.html",
+      "source_url": "https://finance.yahoo.co.jp/quote/0331418A/history",
       "price": 37226.0,
       "change": 2.0,
       "change_pct": 0.005,
@@ -12165,7 +12165,7 @@
       "symbol": "03311187",
       "group": "fund",
       "currency": "JPY_10000",
-      "source_url": "https://emaxis.am.mufg.jp/fund/253266.html",
+      "source_url": "https://finance.yahoo.co.jp/quote/03311187/history",
       "price": 44419.0,
       "change": 2.0,
       "change_pct": 0.005,
@@ -13246,10 +13246,10 @@
       "group": "fund",
       "currency": "JPY_10000",
       "source_url": "https://apl.wealthadvisor.jp/webasp/sbi_am/pc/basic/sa_2024100101.html",
-      "price": 13369.0,
-      "change": 8.0,
-      "change_pct": 0.06,
-      "as_of": "2026-12-28",
+      "price": 13456.0,
+      "change": 87.0,
+      "change_pct": 0.651,
+      "as_of": "2026-12-29",
       "status": "ok",
       "history": [
         {
@@ -14315,6 +14315,10 @@
         {
           "date": "2026-12-28",
           "value": 13369.0
+        },
+        {
+          "date": "2026-12-29",
+          "value": 13456.0
         }
       ]
     },
@@ -14326,16 +14330,12 @@
       "group": "metal",
       "currency": "JPY_GRAM",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF/",
-      "price": 18824.4,
-      "change": -163.4,
-      "change_pct": -0.861,
-      "as_of": "2026-12-28",
+      "price": 18843.35,
+      "change": 87.66,
+      "change_pct": 0.467,
+      "as_of": "2026-12-29",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-11-24",
-          "value": 20625.09
-        },
         {
           "date": "2025-11-25",
           "value": 20889.22
@@ -15470,7 +15470,11 @@
         },
         {
           "date": "2026-12-28",
-          "value": 18824.4
+          "value": 18755.69
+        },
+        {
+          "date": "2026-12-29",
+          "value": 18843.35
         }
       ]
     }
