@@ -1,20 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T20:53:47+00:00",
+  "generated_at": "2026-12-30T01:59:59+00:00",
   "timezone": "Asia/Tokyo",
   "fx": {
-    "usd_jpy": 162.74001,
-    "previous_usd_jpy": 161.907,
-    "change": 0.83301,
-    "change_pct": 0.514,
-    "as_of": "2026-12-29",
-    "previous_as_of": "2026-12-28",
+    "usd_jpy": 162.737,
+    "previous_usd_jpy": 162.58299,
+    "change": 0.15401,
+    "change_pct": 0.095,
+    "as_of": "2026-12-30",
+    "previous_as_of": "2026-12-29",
     "status": "ok",
     "history": [
-      {
-        "date": "2025-12-05",
-        "value": 155.142
-      },
       {
         "date": "2025-12-08",
         "value": 155.34
@@ -1149,7 +1145,11 @@
       },
       {
         "date": "2026-12-29",
-        "value": 162.74001
+        "value": 162.58299
+      },
+      {
+        "date": "2026-12-30",
+        "value": 162.737
       }
     ]
   },
@@ -1162,10 +1162,10 @@
       "group": "jp",
       "currency": "JPY",
       "source_url": "https://finance.yahoo.co.jp/quote/6301.T",
-      "price": 6199.0,
-      "change": 31.0,
-      "change_pct": 0.503,
-      "as_of": "2026-12-29",
+      "price": 6280.0,
+      "change": 81.0,
+      "change_pct": 1.307,
+      "as_of": "2026-12-30",
       "status": "ok",
       "history": [
         {
@@ -2235,6 +2235,10 @@
         {
           "date": "2026-12-29",
           "value": 6199.0
+        },
+        {
+          "date": "2026-12-30",
+          "value": 6280.0
         }
       ]
     },
@@ -2246,10 +2250,10 @@
       "group": "jp",
       "currency": "JPY",
       "source_url": "https://finance.yahoo.co.jp/quote/4063.T",
-      "price": 5592.0,
-      "change": 84.0,
-      "change_pct": 1.525,
-      "as_of": "2026-12-29",
+      "price": 5615.0,
+      "change": 23.0,
+      "change_pct": 0.411,
+      "as_of": "2026-12-30",
       "status": "ok",
       "history": [
         {
@@ -3319,6 +3323,10 @@
         {
           "date": "2026-12-29",
           "value": 5592.0
+        },
+        {
+          "date": "2026-12-30",
+          "value": 5615.0
         }
       ]
     },
@@ -3330,10 +3338,10 @@
       "group": "jp",
       "currency": "JPY",
       "source_url": "https://finance.yahoo.co.jp/quote/2802.T",
-      "price": 4294.0,
-      "change": 59.0,
-      "change_pct": 1.393,
-      "as_of": "2026-12-29",
+      "price": 4310.0,
+      "change": 16.0,
+      "change_pct": 0.373,
+      "as_of": "2026-12-30",
       "status": "ok",
       "history": [
         {
@@ -4403,6 +4411,10 @@
         {
           "date": "2026-12-29",
           "value": 4294.0
+        },
+        {
+          "date": "2026-12-30",
+          "value": 4310.0
         }
       ]
     },
@@ -9974,9 +9986,9 @@
       "group": "index",
       "currency": "PTS",
       "source_url": "https://finance.yahoo.com/quote/%5EGSPC",
-      "price": 7392.8501,
-      "change": -26.12011,
-      "change_pct": -0.352,
+      "price": 7393.3999,
+      "change": -25.57031,
+      "change_pct": -0.345,
       "as_of": "2026-12-29",
       "status": "ok",
       "history": [
@@ -11074,7 +11086,7 @@
         },
         {
           "date": "2026-12-29",
-          "value": 7392.8501
+          "value": 7393.3999
         }
       ]
     },
@@ -14338,9 +14350,9 @@
       "group": "metal",
       "currency": "JPY_GRAM",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF/",
-      "price": 18620.92,
-      "change": -134.77,
-      "change_pct": -0.719,
+      "price": 18631.18,
+      "change": -124.51,
+      "change_pct": -0.664,
       "as_of": "2026-12-29",
       "status": "ok",
       "history": [
@@ -15482,7 +15494,7 @@
         },
         {
           "date": "2026-12-29",
-          "value": 18620.92
+          "value": 18631.18
         }
       ]
     }
