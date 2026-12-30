@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T22:33:06+00:00",
+  "generated_at": "2026-12-30T23:50:56+00:00",
   "timezone": "Asia/Tokyo",
   "fx": {
-    "usd_jpy": 162.342,
+    "usd_jpy": 162.437,
     "previous_usd_jpy": 162.58299,
-    "change": -0.24099,
-    "change_pct": -0.148,
+    "change": -0.14599,
+    "change_pct": -0.09,
     "as_of": "2026-12-30",
     "previous_as_of": "2026-12-29",
     "status": "ok",
@@ -1149,7 +1149,7 @@
       },
       {
         "date": "2026-12-30",
-        "value": 162.342
+        "value": 162.437
       }
     ]
   },
@@ -14338,9 +14338,9 @@
       "group": "metal",
       "currency": "JPY_GRAM",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF/",
-      "price": 18461.08,
-      "change": -169.58,
-      "change_pct": -0.91,
+      "price": 18458.82,
+      "change": -171.84,
+      "change_pct": -0.922,
       "as_of": "2026-12-30",
       "status": "ok",
       "history": [
@@ -15482,7 +15482,7 @@
         },
         {
           "date": "2026-12-30",
-          "value": 18461.08
+          "value": 18458.82
         }
       ]
     }
