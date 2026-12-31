@@ -1,20 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-30T23:50:56+00:00",
+  "generated_at": "2026-12-31T06:58:00+00:00",
   "timezone": "Asia/Tokyo",
   "fx": {
-    "usd_jpy": 162.437,
-    "previous_usd_jpy": 162.58299,
-    "change": -0.14599,
-    "change_pct": -0.09,
-    "as_of": "2026-12-30",
-    "previous_as_of": "2026-12-29",
+    "usd_jpy": 162.438,
+    "previous_usd_jpy": 162.73599,
+    "change": -0.29799,
+    "change_pct": -0.183,
+    "as_of": "2026-12-31",
+    "previous_as_of": "2026-12-30",
     "status": "ok",
     "history": [
-      {
-        "date": "2025-12-08",
-        "value": 155.34
-      },
       {
         "date": "2025-12-09",
         "value": 155.84399
@@ -1149,7 +1145,11 @@
       },
       {
         "date": "2026-12-30",
-        "value": 162.437
+        "value": 162.73599
+      },
+      {
+        "date": "2026-12-31",
+        "value": 162.438
       }
     ]
   },
@@ -14338,16 +14338,12 @@
       "group": "metal",
       "currency": "JPY_GRAM",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF/",
-      "price": 18458.82,
-      "change": -171.84,
-      "change_pct": -0.922,
-      "as_of": "2026-12-30",
+      "price": 18676.19,
+      "change": 188.1,
+      "change_pct": 1.017,
+      "as_of": "2026-12-31",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-11-26",
-          "value": 20921.43
-        },
         {
           "date": "2025-11-28",
           "value": 21379.37
@@ -15482,7 +15478,11 @@
         },
         {
           "date": "2026-12-30",
-          "value": 18458.82
+          "value": 18488.09
+        },
+        {
+          "date": "2026-12-31",
+          "value": 18676.19
         }
       ]
     }
