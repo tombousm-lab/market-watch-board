@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T11:33:19+00:00",
+  "generated_at": "2027-01-01T20:11:43+00:00",
   "timezone": "Asia/Tokyo",
   "fx": {
     "usd_jpy": 162.55,
@@ -1169,10 +1169,6 @@
       "status": "ok",
       "history": [
         {
-          "date": "2025-11-27",
-          "value": 5127.0
-        },
-        {
           "date": "2025-11-28",
           "value": 5122.0
         },
@@ -2249,10 +2245,6 @@
       "status": "ok",
       "history": [
         {
-          "date": "2025-11-27",
-          "value": 4644.0
-        },
-        {
           "date": "2025-11-28",
           "value": 4702.0
         },
@@ -3328,10 +3320,6 @@
       "as_of": "2026-12-30",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-11-27",
-          "value": 3614.0
-        },
         {
           "date": "2025-11-28",
           "value": 3623.0
@@ -11073,17 +11061,13 @@
       "symbol": "0331418A",
       "group": "fund",
       "currency": "JPY_10000",
-      "source_url": "https://www.am.mufg.jp/fund/253425.html",
+      "source_url": "https://finance.yahoo.co.jp/quote/0331418A/history",
       "price": 37329.0,
       "change": -33.0,
       "change_pct": -0.088,
       "as_of": "2026-12-30",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-11-27",
-          "value": 32563.0
-        },
         {
           "date": "2025-11-28",
           "value": 32705.0
@@ -12153,17 +12137,13 @@
       "symbol": "03311187",
       "group": "fund",
       "currency": "JPY_10000",
-      "source_url": "https://emaxis.am.mufg.jp/fund/253266.html",
+      "source_url": "https://finance.yahoo.co.jp/quote/03311187/history",
       "price": 44443.0,
       "change": -136.0,
       "change_pct": -0.305,
       "as_of": "2026-12-30",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-11-27",
-          "value": 38805.0
-        },
         {
           "date": "2025-11-28",
           "value": 38984.0
@@ -13240,10 +13220,6 @@
       "as_of": "2026-12-30",
       "status": "ok",
       "history": [
-        {
-          "date": "2025-11-27",
-          "value": 12018.0
-        },
         {
           "date": "2025-11-28",
           "value": 12064.0
