@@ -1,20 +1,16 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T02:57:52+00:00",
+  "generated_at": "2027-01-01T11:33:19+00:00",
   "timezone": "Asia/Tokyo",
   "fx": {
-    "usd_jpy": 162.427,
-    "previous_usd_jpy": 162.73599,
-    "change": -0.30899,
-    "change_pct": -0.19,
-    "as_of": "2026-12-31",
-    "previous_as_of": "2026-12-30",
+    "usd_jpy": 162.55,
+    "previous_usd_jpy": 162.427,
+    "change": 0.123,
+    "change_pct": 0.076,
+    "as_of": "2027-01-01",
+    "previous_as_of": "2026-12-31",
     "status": "ok",
     "history": [
-      {
-        "date": "2025-12-09",
-        "value": 155.84399
-      },
       {
         "date": "2025-12-10",
         "value": 156.838
@@ -1150,6 +1146,10 @@
       {
         "date": "2026-12-31",
         "value": 162.427
+      },
+      {
+        "date": "2027-01-01",
+        "value": 162.55
       }
     ]
   },
@@ -11073,7 +11073,7 @@
       "symbol": "0331418A",
       "group": "fund",
       "currency": "JPY_10000",
-      "source_url": "https://finance.yahoo.co.jp/quote/0331418A/history",
+      "source_url": "https://www.am.mufg.jp/fund/253425.html",
       "price": 37329.0,
       "change": -33.0,
       "change_pct": -0.088,
@@ -12153,7 +12153,7 @@
       "symbol": "03311187",
       "group": "fund",
       "currency": "JPY_10000",
-      "source_url": "https://finance.yahoo.co.jp/quote/03311187/history",
+      "source_url": "https://emaxis.am.mufg.jp/fund/253266.html",
       "price": 44443.0,
       "change": -136.0,
       "change_pct": -0.305,
@@ -14314,9 +14314,9 @@
       "group": "metal",
       "currency": "JPY_GRAM",
       "source_url": "https://finance.yahoo.com/quote/GC%3DF/",
-      "price": 18741.77,
-      "change": 253.68,
-      "change_pct": 1.372,
+      "price": 18782.5,
+      "change": 294.41,
+      "change_pct": 1.592,
       "as_of": "2026-12-31",
       "status": "ok",
       "history": [
@@ -15458,7 +15458,7 @@
         },
         {
           "date": "2026-12-31",
-          "value": 18741.77
+          "value": 18782.5
         }
       ]
     }
